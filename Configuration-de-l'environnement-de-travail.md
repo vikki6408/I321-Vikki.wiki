@@ -6,11 +6,15 @@
 
 **Installer WebStorm 2025.2** \
 [Installer WebsStorm](https://www.jetbrains.com/webstorm/download/?section=windows) 
-> 1. Choisissez la dernière version puis configurer votre application
+> 1. Choisissez la dernière version puis configurer votre application.
+> 2. Activer la licence webstorm en vous connectant à votre compte. (Si vous n'en avez pas crée en un)
+<img width="235" height="59" alt="image" src="https://github.com/user-attachments/assets/cb3057f9-6832-4f65-99cd-732cea19679b" />
+
 
 **Installer Node.js 22.18.0 et npm 11.52** \
 [Installer Node.js et npm](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm) \.
 > 1. Choisissez la dernière version LTS
-> 2. Vérifier l'installation avec la commande -v
+> 2. Lors de la configuration selectionner les package npm
+> 3. Vérifier l'installation avec la commande -v
 <img width="335" height="108" alt="image" src="https://github.com/user-attachments/assets/f5d1edf2-87d7-4faa-9f3d-037a74b1570b" />
 
