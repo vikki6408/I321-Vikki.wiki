@@ -14,7 +14,7 @@
 # Installer Node.js 22.18.0 et npm 11.52
 [Installer Node.js et npm](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm) \.
 > 1. Choisissez la dernière version LTS
-> 2. Lors de la configuration selectionner les package npm
+> 2. Lors de la configuration selectionner les packages npm
 > 3. Vérifier l'installation avec la commande -v
 <img width="335" height="108" alt="image" src="https://github.com/user-attachments/assets/f5d1edf2-87d7-4faa-9f3d-037a74b1570b" />
 
