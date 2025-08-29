@@ -2,25 +2,32 @@
 une route **getPizza **qui permettra d'en sélectionner une pour par exemple l'afficher sur la piazza du moment
 -> paramètre : nom de la pizza
 -> retourne la pizza choisie et c'est caractéristique
+-> get/pizzas/:id
 
 une route **getAllPizza **permettant d'afficher toute les pizza
 -> paramètre : aucun
 -> retourne toute les pizzas et leurs infos
+-> get/pizzas
 
 une route **modifyPizza **permettant de modifier les information comme le prix, le nom, les ingrédients
 -> paramètre : prix, nom et ingrédient 
 -> retourne les infos modifiée de la pizza
+-> put/pizzas/:id
 
 une route **createPizza **permettant d'ajouter une pizza au menu
 -> paramètre : prix, nom et ingrédient 
 -> retourne les infos de la pizza
+-> post/pizzas
 
 une route **deletePizza **permettant de supprimer une pizza du menu
 -> paramètre : nom de la pizza
 -> retourne rien (la pizza dois disparaitre du menu)
+-> delete/pizzas/:id
+
+Patch
+contenu du body
 
 # Base de donnée
-contient : 
-- Nom en texte
-- Prix en texte
-- Ingrédient en texte
+contient : 2 table
+Pizzas : nom, prix, image
+Ingrédients : nom
