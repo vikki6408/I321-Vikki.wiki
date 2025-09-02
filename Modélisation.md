@@ -37,9 +37,9 @@ Pizzas : nom, prix, image
 Ingrédients : nom  
 
 MCD  
-<img width="787" height="357" alt="image" src="https://github.com/user-attachments/assets/23bfdac4-49bb-49e0-9e93-365a5cda83d2" />  
+<img width="639" height="267" alt="image" src="https://github.com/user-attachments/assets/0f6870ce-3930-472f-baae-c4306c3698d5" />  
 
 MLD  
-<img width="841" height="293" alt="image" src="https://github.com/user-attachments/assets/230c9676-4b9c-427b-bbf6-ed1708fa63ab" />
+<img width="665" height="228" alt="image" src="https://github.com/user-attachments/assets/96aec83c-cf10-4070-aaf7-338a81b78b34" />
 
 
