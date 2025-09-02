@@ -25,9 +25,9 @@ une route **deletePizza **permettant de supprimer une pizza du menu
 -> delete/pizzas/:id  
 
 une route **patchPizza ** qui permettra de modifier juste un élément de la liste  
--> paramètre : le nom de la pizza, l'élément a modifier
--> retourne : la modification
--> patch/pizzas/:id  
+-> paramètre : prix, ingrédient  
+-> retourne : la modification  
+-> patch/pizzas/:id    
 
 Toute les mêmes routes existeront pour les ingrédients.
 
